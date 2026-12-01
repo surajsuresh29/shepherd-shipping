@@ -1,6 +1,6 @@
 {
-  "commit": "390231c4ade9bc2004a3a137ccc90cf7a443e086",
-  "generated": "2026-12-01T17:55:28.387Z",
+  "commit": "142ff792e41a8d399d9e868d1ce865253c9cc5fe",
+  "generated": "2026-12-01T17:55:32.340Z",
   "metadata": [
     {
       "__outstatic": {
@@ -17,23 +17,6 @@
       "slug": "test-blog-2",
       "status": "published",
       "title": "Test blog 2"
-    },
-    {
-      "__outstatic": {
-        "commit": "5036bc8fa1808ccc314e1c9ecb19af29a427432e",
-        "hash": "1855772075",
-        "path": "outstatic/content/posts/test-article.mdx"
-      },
-      "author": {
-        "name": "Suraj Suresh",
-        "picture": "https://avatars.githubusercontent.com/u/39479214?v=4"
-      },
-      "collection": "posts",
-      "featured": true,
-      "publishedAt": "2026-10-10T20:23:12.551Z",
-      "slug": "test-article",
-      "status": "published",
-      "title": "Test Article"
     },
     {
       "__outstatic": {
