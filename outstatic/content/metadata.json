@@ -1,6 +1,6 @@
 {
-  "commit": "94459cb13b0bb2eef6009fecd4ba1b71d7321476",
-  "generated": "2026-12-01T17:55:23.336Z",
+  "commit": "390231c4ade9bc2004a3a137ccc90cf7a443e086",
+  "generated": "2026-12-01T17:55:28.387Z",
   "metadata": [
     {
       "__outstatic": {
@@ -55,22 +55,6 @@
       "slug": "test-cover-image",
       "status": "published",
       "title": "test cover image"
-    },
-    {
-      "__outstatic": {
-        "commit": "2a2a03bf06856d3380551a5067f0e584b7c014b6",
-        "hash": "3861781776",
-        "path": "outstatic/content/posts/test-article-nov-3.md"
-      },
-      "author": {
-        "name": "Suraj Suresh",
-        "picture": "https://avatars.githubusercontent.com/u/39479214?v=4"
-      },
-      "collection": "posts",
-      "publishedAt": "2026-11-03T17:15:43.943Z",
-      "slug": "test-article-nov-3",
-      "status": "published",
-      "title": "Test Article - Nov 3"
     },
     {
       "__outstatic": {
