@@ -10,8 +10,8 @@ const headOffice = {
   name: "Head office, Dafza",
   address: "D-07, Dafza, Dubai–UAE PO Box: 121743",
   phone: "+971 (4) 295 2885",
-  email: "salesdwc@shepherdshipping.com",
-  hours: "Mon to Sat, 8:30am to 5:00 pm",
+  email: "infodwc@shepherdshipping.com",
+  hours: "Mon to Sat, 8:30 am to 3:00 am",
   offDay: "Sun off",
 };
 

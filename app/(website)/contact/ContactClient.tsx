@@ -34,10 +34,10 @@ const officesData: OfficeLocation[] = [
       "+971 56 175 7279",
       "+971 (4) 295 2885",
     ],
-    hours: "Mon to Sat, 8:30am–3:00pm, Sun off",
+    hours: "Mon to Sat, 8:30 am–3:00 am, Sun off",
   },
   {
-    name: "Branch 2",
+    name: "Naif Branch",
     sublabel: "Naif, Dubai",
     address: "Al Dalal Building, S03, Naif, Dubai",
     phones: [
@@ -48,8 +48,8 @@ const officesData: OfficeLocation[] = [
     hours: "Mon to Sat, 11am–11:30pm, Sun off",
   },
   {
-    name: "Branch 3",
-    sublabel: "Jebel Ali Free Zone",
+    name: "Jebel Ali Branch",
+    sublabel: "Jebel Ali Free Zone, Dubai",
     address:
       'Warehouse # A001, Dubai Traders Market "Yiwu Market", Jebel Ali Free Zone, Dubai, UAE',
     phones: [
@@ -60,19 +60,8 @@ const officesData: OfficeLocation[] = [
     hours: "Mon to Sat, 8:30am–6:30pm, Sun off",
   },
   {
-    name: "Branch 4",
-    sublabel: "Jebel Ali North",
-    address: "Building No. RA08FB01, near Gate No. 7, Jebel Ali North",
-    phones: [
-      "+971 56 175 7275",
-      "+971 50 175 7209",
-      "+971 (4) 330 5266",
-    ],
-    hours: "Mon to Sat, 8:30am–6:30pm, Sun off",
-  },
-  {
-    name: "Branch 5",
-    sublabel: "Umm Ramool, Rashidiya",
+    name: "Umm Ramool Warehouse",
+    sublabel: "Rashidiya, Dubai",
     address:
       "Shepherd International Logistics, Warehouse No. 8, 5th Street, Umm Ramool, Rashidiya",
     phones: [
@@ -83,7 +72,7 @@ const officesData: OfficeLocation[] = [
   },
   {
     name: "Hong Kong Branch",
-    sublabel: "Kwun Tong",
+    sublabel: "Kwun Tong, Hong Kong",
     address:
       "Shepherd International Logistics Hong Kong Limited, Unit D1, 12/F, Hoi Bun Industrial Building, 6 Wing Yip Street, Kwun Tong, 觀塘榮業街6號 海濱工業大廈12樓D1室",
     phones: ["+852 9444 5554"],
@@ -97,12 +86,28 @@ const officesData: OfficeLocation[] = [
     hours: "—",
   },
   {
-    name: "India",
-    sublabel: "coming soon",
-    address: "—",
-    phones: ["—"],
+    name: "India Branch",
+    sublabel: "Navi Mumbai, India",
+    address:
+      "No 2210, Plan S Business Park, Plot 180/1, MIDC Industrial Area, Shiravane, Nerul, Navi Mumbai, Maharashtra 400706",
+    phones: [],
     hours: "—",
-    isComingSoon: true,
+  },
+  {
+    name: "China Office",
+    sublabel: "Guangzhou, China",
+    address:
+      "Shepherd International Logistics Co., LTD., 称牧洋仁（广州）国际物流有限公司, Office 1108, Jinrong Economic and Trade Building, Shi Cen Road, Baiyun District, Guangzhou City.",
+    phones: ["+8613430258424"],
+    hours: "—",
+  },
+  {
+    name: "China Warehouse",
+    sublabel: "Guangzhou, China",
+    address:
+      "Shepherd International Logistics Co., LTD., 称牧洋仁（广州）国际物流有限公司, Warehouse 21-1, Building C, Zhongbei Storage Park, No. 81, Jiaoxin Avenue, Shijing Avenue, Shimen Street, Baiyun District, Guangzhou",
+    phones: [],
+    hours: "—",
   },
 ];
 
@@ -347,10 +352,10 @@ export default function ContactClient() {
                     General sales
                   </span>
                   <a
-                    href="mailto:salesdwc@shepherdshipping.com"
+                    href="mailto:infodwc@shepherdshipping.com"
                     className="text-white font-medium text-sm sm:text-base hover:text-[#51B0B7] transition-colors break-all"
                   >
-                    salesdwc@shepherdshipping.com
+                    infodwc@shepherdshipping.com
                   </a>
                 </div>
               </div>
@@ -366,7 +371,7 @@ export default function ContactClient() {
                     Office hours
                   </span>
                   <p className="text-white/80 text-sm font-normal">
-                    Mon–Sat, 8:30am–3:00pm · Sun off
+                    Mon–Sat, 8:30 am–3:00 am · Sun off
                   </p>
                 </div>
               </div>
@@ -945,7 +950,7 @@ export default function ContactClient() {
               Our offices
             </h2>
             <p className="text-slate-300 text-sm sm:text-base mt-2">
-              8 locations across the UAE, Hong Kong, and North America.
+              {officesData.length} locations across the UAE, India, China, Hong Kong, and North America.
             </p>
           </div>
 
@@ -976,15 +981,19 @@ export default function ContactClient() {
                         Phone
                       </dt>
                       <dd className="mt-0.5 space-y-1">
-                        {office.phones.map((p, pIdx) => (
-                          <a
-                            key={pIdx}
-                            href={`tel:${p.replace(/[^0-9+]/g, "")}`}
-                            className="block text-white hover:text-[#51B0B7] transition-colors"
-                          >
-                            {p}
-                          </a>
-                        ))}
+                        {office.phones.length > 0 ? (
+                          office.phones.map((p, pIdx) => (
+                            <a
+                              key={pIdx}
+                              href={`tel:${p.replace(/[^0-9+]/g, "")}`}
+                              className="block text-white hover:text-[#51B0B7] transition-colors"
+                            >
+                              {p}
+                            </a>
+                          ))
+                        ) : (
+                          <span className="text-slate-500">—</span>
+                        )}
                       </dd>
                     </div>
                     <div>
@@ -1039,7 +1048,7 @@ export default function ContactClient() {
 
                     {/* Phones */}
                     <td className="py-4 px-6 text-xs sm:text-sm">
-                      {office.isComingSoon ? (
+                      {office.isComingSoon || office.phones.length === 0 ? (
                         <span className="text-slate-500">—</span>
                       ) : (
                         <div className="space-y-1">

@@ -122,14 +122,13 @@ export default function Footer() {
               <div className="flex items-start gap-2.5">
                 <Mail className="w-4 h-4 text-secondary mt-0.5 flex-shrink-0" />
                 <div className="text-white/60 text-sm">
-                  <p>salesdwc@shepherdshipping.com</p>
                   <p>infodwc@shepherdshipping.com</p>
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
                 <Clock className="w-4 h-4 text-secondary mt-0.5 flex-shrink-0" />
                 <div className="text-white/60 text-sm">
-                  <p>Mon to Sat, 8:30am to 3:00 pm</p>
+                  <p>Mon to Sat, 8:30 am to 3:00 am</p>
                   <p>Sun off</p>
                 </div>
               </div>
