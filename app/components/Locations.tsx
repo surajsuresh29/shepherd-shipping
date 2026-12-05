@@ -10,7 +10,7 @@ const headOffice = {
   name: "Head office, Dafza",
   address: "D-07, Dafza, Dubai–UAE PO Box: 121743",
   phone: "+971 (4) 295 2885",
-  email: "infodwc@shepherdshipping.com",
+  email: "info@shepherdshipping.com",
   hours: "Mon to Sat, 8:30 am to 3:00 am",
   offDay: "Sun off",
 };
@@ -50,7 +50,7 @@ const branches = [
       "Unit 12, 1/F, Pei Bun Industrial Building, No. 8 Wing Yip Street, Kwun Tong",
     phone: "+852 9446 9564",
     secondPhone: "",
-    hours: "",
+    hours: "Mon to Sat, 8:30am to 6:30 pm, Sun off",
     email: "",
   },
   {
@@ -59,7 +59,7 @@ const branches = [
     address: "1791 NW 84th Ave, Suite B-65, Miami, FL 33126",
     phone: "1 (673) 643 1364",
     secondPhone: "",
-    hours: "",
+    hours: "Mon to Sat, 8:30am to 6:30 pm, Sun off",
     email: "infous@shepherdshipping.com",
   },
   {

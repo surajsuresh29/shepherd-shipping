@@ -76,14 +76,14 @@ const officesData: OfficeLocation[] = [
     address:
       "Shepherd International Logistics Hong Kong Limited, Unit D1, 12/F, Hoi Bun Industrial Building, 6 Wing Yip Street, Kwun Tong, 觀塘榮業街6號 海濱工業大廈12樓D1室",
     phones: ["+852 9444 5554"],
-    hours: "—",
+    hours: "Mon to Sat, 8:30am–6:30pm, Sun off",
   },
   {
     name: "Miami Branch",
     sublabel: "Florida, USA",
     address: "1701 NW 84th Ave, Suite B-16, Miami, FL 33126",
     phones: ["+1-877-841-1954"],
-    hours: "—",
+    hours: "Mon to Sat, 8:30am–6:30pm, Sun off",
   },
   {
     name: "India Branch",
@@ -91,7 +91,7 @@ const officesData: OfficeLocation[] = [
     address:
       "No 2210, Plan S Business Park, Plot 180/1, MIDC Industrial Area, Shiravane, Nerul, Navi Mumbai, Maharashtra 400706",
     phones: [],
-    hours: "—",
+    hours: "Mon to Sat, 8:30am–6:30pm, Sun off",
   },
   {
     name: "China Office",
@@ -99,7 +99,7 @@ const officesData: OfficeLocation[] = [
     address:
       "Shepherd International Logistics Co., LTD., 称牧洋仁（广州）国际物流有限公司, Office 1108, Jinrong Economic and Trade Building, Shi Cen Road, Baiyun District, Guangzhou City.",
     phones: ["+8613430258424"],
-    hours: "—",
+    hours: "Mon to Sat, 8:30am–6:30pm, Sun off",
   },
   {
     name: "China Warehouse",
@@ -107,7 +107,7 @@ const officesData: OfficeLocation[] = [
     address:
       "Shepherd International Logistics Co., LTD., 称牧洋仁（广州）国际物流有限公司, Warehouse 21-1, Building C, Zhongbei Storage Park, No. 81, Jiaoxin Avenue, Shijing Avenue, Shimen Street, Baiyun District, Guangzhou",
     phones: [],
-    hours: "—",
+    hours: "Mon to Sat, 8:30am–6:30pm, Sun off",
   },
 ];
 
@@ -352,10 +352,10 @@ export default function ContactClient() {
                     General sales
                   </span>
                   <a
-                    href="mailto:infodwc@shepherdshipping.com"
+                    href="mailto:info@shepherdshipping.com"
                     className="text-white font-medium text-sm sm:text-base hover:text-[#51B0B7] transition-colors break-all"
                   >
-                    infodwc@shepherdshipping.com
+                    info@shepherdshipping.com
                   </a>
                 </div>
               </div>

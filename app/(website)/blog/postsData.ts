@@ -128,7 +128,7 @@ To enhance our direct container management and on-dock customs support, Shepherd
 
 This location places our documentation, surveyor, and operations teams directly adjacent to DP World terminal gates, guaranteeing immediate turnaround on container releases, seal inspections, and port clearances.
 
-Visit us at our JAFZA office or reach out to our team at infodwc@shepherdshipping.com for direct ocean logistics inquiries.
+Visit us at our JAFZA office or reach out to our team at info@shepherdshipping.com for direct ocean logistics inquiries.
     `.trim(),
   },
   {

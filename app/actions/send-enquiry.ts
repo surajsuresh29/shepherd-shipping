@@ -251,7 +251,7 @@ export async function sendEnquiry(
   }
 
   const resend = new Resend(resendApiKey);
-  const toEmail = process.env.CONTACT_EMAIL_TO || "marketing@yourdomain.com";
+  const toEmail = process.env.CONTACT_EMAIL_TO || "marketing@shepherdshipping.com";
   const fromEmail =
     process.env.RESEND_FROM_EMAIL || "Shepherd Logistics <onboarding@resend.dev>";
 
@@ -294,11 +294,10 @@ export async function sendEnquiry(
     ? `
           <div style="background-color: #fef2f2; border-left: 4px solid #dc2626; padding: 14px 16px; margin-top: 16px; border-radius: 4px;">
             <p style="margin: 0 0 6px 0; color: #991b1b; font-size: 12px; font-weight: 700; text-transform: uppercase;">⚠ Contains dangerous / hazardous goods</p>
-            <p style="margin: 0; color: #7f1d1d; font-size: 14px; white-space: pre-wrap; line-height: 1.5;">${
-              data.hazardousNotes
-                ? escapeHtml(data.hazardousNotes)
-                : "No additional details provided."
-            }</p>
+            <p style="margin: 0; color: #7f1d1d; font-size: 14px; white-space: pre-wrap; line-height: 1.5;">${data.hazardousNotes
+      ? escapeHtml(data.hazardousNotes)
+      : "No additional details provided."
+    }</p>
           </div>`
     : "";
 

@@ -32,12 +32,12 @@ export default function CTA() {
             <span className="font-semibold text-primary">+971 (4) 295 2885</span>
           </a>
           <a
-            href="mailto:infodwc@shepherdshipping.com"
+            href="mailto:info@shepherdshipping.com"
             className="flex items-center gap-2 text-slate-700 hover:text-secondary-dark transition-colors"
           >
             <Mail className="w-4 h-4 text-secondary-dark flex-shrink-0" />
             <span className="font-semibold text-primary">
-              infodwc@shepherdshipping.com
+              info@shepherdshipping.com
             </span>
           </a>
         </div>
