@@ -1,29 +1,35 @@
+import Image from "next/image";
+import heroShipImg from "@/public/hero-ship.png";
+import HeroBackgroundVideo from "./HeroBackgroundVideo";
 import StatsBar from "./StatsBar";
 
 export default function Hero() {
   return (
     <section id="home">
       {/* Hero Area */}
-      <div className="relative w-full min-h-[85vh] lg:min-h-[900px] flex flex-col justify-start overflow-hidden bg-transparent">
+      <div className="relative w-full min-h-[85vh] lg:min-h-[900px] flex flex-col justify-start overflow-hidden bg-[#18375A]">
         {/* Seamless Navbar Transition & Text Contrast Gradient */}
         <div 
           className="absolute inset-0 z-[1]" 
           style={{ background: 'linear-gradient(to bottom, rgba(24, 55, 90, 1) 0%, rgba(24, 55, 90, 1) 100px, rgba(24, 55, 90, 0.7) 250px, rgba(24, 55, 90, 0) 600px)' }}
         />
 
-        {/* Background Video — autoplaying, looping, muted */}
+        {/* Background Media — optimized placeholder image immediately, fading smoothly into video */}
         <div className="absolute inset-0 z-0">
-          <video
-            autoPlay
-            loop
-            muted
-            playsInline
-            poster="/hero-ship.png"
-            className="w-full h-full object-cover scale-110 translate-y-24 md:translate-y-32"
-            style={{ objectPosition: 'center top' }}
-          >
-            <source src="/hero,ship_compressed.mp4" type="video/mp4" />
-          </video>
+          <div className="relative w-full h-full scale-110 translate-y-24 md:translate-y-32">
+            <Image
+              src={heroShipImg}
+              alt=""
+              fill
+              sizes="100vw"
+              loading="eager"
+              fetchPriority="high"
+              placeholder="blur"
+              className="object-cover object-top"
+              aria-hidden="true"
+            />
+            <HeroBackgroundVideo />
+          </div>
         </div>
 
         {/* Content (Aligned top-left) */}
