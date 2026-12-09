@@ -1,6 +1,6 @@
 {
-  "commit": "7cd2993bb8193366a5899a0362449db11e2ccda0",
-  "generated": "2026-12-09T05:03:25.571Z",
+  "commit": "2c10fcda5604a6d0165a0f2c1bdcc61b43804764",
+  "generated": "2026-12-09T05:10:39.801Z",
   "metadata": [
     {
       "__outstatic": {
@@ -24,18 +24,23 @@
     },
     {
       "__outstatic": {
-        "commit": "7cd2993bb8193366a5899a0362449db11e2ccda0",
-        "hash": "1054824530",
-        "path": "outstatic/content/posts/free-zone-vs-mainland-in-the-uae-how-it-changes-your-shipping-customs-and-vat.md"
+        "commit": "2c10fcda5604a6d0165a0f2c1bdcc61b43804764",
+        "hash": "1568198586",
+        "path": "outstatic/content/posts/free-zone-vs-mainland-uae-shipping-customs.md"
       },
       "author": {
         "name": "Anil Kanattu ",
         "picture": "https://avatars.githubusercontent.com/u/356550452?v=4"
       },
+      "category": "Customs",
       "collection": "posts",
+      "coverImage": "https://images.unsplash.com/photo-1684695749267-233af13276d0?w=1200&h=630&fit=crop&fm=webp&q=75",
+      "description": "Free zone or mainland? How your UAE licence changes customs duty, VAT, re-exports and who can clear your cargo, explained by a Dubai freight forwarder.",
+      "photoCaption": "Customs & VAT",
       "publishedAt": "2026-12-09T05:02:14.186Z",
-      "slug": "free-zone-vs-mainland-in-the-uae-how-it-changes-your-shipping-customs-and-vat",
-      "status": "draft",
+      "readTime": "7",
+      "slug": "free-zone-vs-mainland-uae-shipping-customs",
+      "status": "published",
       "title": "Free Zone vs Mainland in the UAE: How It Changes Your Shipping, Customs and VAT"
     }
   ]

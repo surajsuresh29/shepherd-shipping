@@ -1,11 +1,16 @@
 ---
 title: "Free Zone vs Mainland in the UAE: How It Changes Your Shipping, Customs and VAT"
 publishedAt: 2026-12-09T05:02:14.186Z
-status: draft
+status: published
 author:
   name: "Anil Kanattu "
   picture: https://avatars.githubusercontent.com/u/356550452?v=4
-slug: free-zone-vs-mainland-in-the-uae-how-it-changes-your-shipping-customs-and-vat
+slug: free-zone-vs-mainland-uae-shipping-customs
+description: Free zone or mainland? How your UAE licence changes customs duty, VAT, re-exports and who can clear your cargo, explained by a Dubai freight forwarder.
+coverImage: https://images.unsplash.com/photo-1684695749267-233af13276d0?w=1200&h=630&fit=crop&fm=webp&q=75
+photoCaption: Customs & VAT
+category: Customs
+readTime: "7"
 ---
 
 Most people pick a free zone or a mainland licence based on setup cost, office space or visas. Shipping rarely comes into it.
