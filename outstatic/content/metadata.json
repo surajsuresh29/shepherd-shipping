@@ -1,6 +1,6 @@
 {
-  "commit": "db98a1042630002bd7037fe56954381e45acb523",
-  "generated": "2026-12-09T04:59:22.170Z",
+  "commit": "7cd2993bb8193366a5899a0362449db11e2ccda0",
+  "generated": "2026-12-09T05:03:25.571Z",
   "metadata": [
     {
       "__outstatic": {
@@ -21,6 +21,22 @@
       "slug": "incoterms-explained-how-to-read-the-three-letters-on-your-quote-before-they-cost-you",
       "status": "published",
       "title": "Incoterms Explained: How to Read the Three Letters on Your Quote Before They Cost You"
+    },
+    {
+      "__outstatic": {
+        "commit": "7cd2993bb8193366a5899a0362449db11e2ccda0",
+        "hash": "1054824530",
+        "path": "outstatic/content/posts/free-zone-vs-mainland-in-the-uae-how-it-changes-your-shipping-customs-and-vat.md"
+      },
+      "author": {
+        "name": "Anil Kanattu ",
+        "picture": "https://avatars.githubusercontent.com/u/356550452?v=4"
+      },
+      "collection": "posts",
+      "publishedAt": "2026-12-09T05:02:14.186Z",
+      "slug": "free-zone-vs-mainland-in-the-uae-how-it-changes-your-shipping-customs-and-vat",
+      "status": "draft",
+      "title": "Free Zone vs Mainland in the UAE: How It Changes Your Shipping, Customs and VAT"
     }
   ]
 }
