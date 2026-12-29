@@ -1,7 +1,19 @@
 {
-  "commit": "25f2ad870a147789ca3240d72f5209af4d791094",
-  "generated": "2026-12-29T06:50:58.483Z",
+  "commit": "e682effd6c3ce6ca74c4bdf37db6b80dcad3a158",
+  "generated": "2026-12-29T06:51:18.949Z",
   "media": [
+    {
+      "__outstatic": {
+        "commit": "e682effd6c3ce6ca74c4bdf37db6b80dcad3a158",
+        "hash": "3958168961",
+        "path": "public/media/images/anil-kanattu--M1OD.png"
+      },
+      "alt": "",
+      "filename": "anil-kanattu--M1OD.png",
+      "publishedAt": "2026-12-29T06:51:18.949Z",
+      "source": "images",
+      "type": "image"
+    },
     {
       "__outstatic": {
         "commit": "d97de9ec2d1388a615f400460975089d3cb4d2f8",
