@@ -1,7 +1,7 @@
 ---
 title: "Sending Cargo from Dubai: Straight Answers to the 10 Questions People Ask Most"
 publishedAt: 2026-12-29T06:43:40.762Z
-status: draft
+status: published
 author:
   name: "Anil Kanattu "
   picture: /media/images/anil-kanattu--M1OD.png
@@ -54,7 +54,7 @@ The sailing or flight is only part of it. Customs clearance, inspections and the
 
 The term is used loosely, and that's where many disputes start. A full door-to-door service has five legs:
 
-Diagram of the five legs of a door-to-door shipment: pickup, export clearance, main leg, import clearance and delivery
+![Diagram of the five legs of a door-to-door shipment: pickup, export clearance, main leg, import clearance and delivery](/media/images/door-to-door-cargo-five-legs-AwMT.webp)
 
 The one that catches people out is **leg 4, import clearance at the destination**. Duties, taxes, inspections and port storage there are often not included in the price.
 
@@ -66,7 +66,7 @@ Ask for your quote to say "duties paid" or "duties unpaid", and get it in writin
 
 **When bringing goods into the UAE mainland:** most goods pay [5% duty on the CIF value](https://u.ae/en/information-and-services/finance-and-investment/clearing-the-customs-and-paying-customs-duty/rate-of-customs-duty-), meaning the goods plus freight and insurance. Alcohol and tobacco are charged at higher rates. Then import VAT of 5% is charged on [the CIF value plus the duty](https://www.meydanfz.ae/blog/import-duty-calculation-uae), not on the CIF value alone.
 
-Waterfall chart showing AED 10,000 of goods plus freight, insurance, 5% duty and 5% VAT becoming AED 12,127.50
+![Waterfall chart showing AED 10,000 of goods plus freight, insurance, 5% duty and 5% VAT becoming AED 12,127.50](/media/images/uae-import-duty-vat-landed-cost-example-Q1Nj.webp)
 
 So AED 10,000 worth of goods ends up costing about AED 12,127.50 by the time it lands, before clearing and delivery fees. If your business is VAT-registered, you can usually reclaim the import VAT.
 
@@ -98,7 +98,8 @@ For commercial goods, yes. Any business importing or exporting through Dubai nee
 
 This is the question behind most forum posts, and for good reason.
 
-In August 2025, Khaleej Times reported that a Sharjah cargo firm [vanished with customers' goods worth about Dh2 million](https://www.khaleejtimes.com/uae/crime/pakistan-raveed-alam-cargo-service-scam-sharjah). Customers had found it by searching Google for cheap cargo, and it advertised low prices and free pickup. When the goods didn't arrive, the phones went dead, and later the warehouse was found empty. Gulf News and The National have reported similar cases over the years.
+In August 2025, Khaleej Times reported that a Sharjah cargo firm [vanished with customers' goods worth about Dh2 million](https://www.khaleejtimes.com/uae/crime/pakistan-raveed-alam-cargo-service-scam-sharjah). Customers had found it by searching Google for cheap cargo, and it advertised low prices and free pickup. When the goods didn't arrive, the phones went dead, and later the warehouse was found empty. Gulf News and The National have reported similar cases over the years.\
+![](/media/images/cargo-company-scam-warning-signs-dubai-c3ND.webp)
 
 Seven warning signs that a cargo company may not deliver, including very low prices, no trade licence and no bill of lading number
 

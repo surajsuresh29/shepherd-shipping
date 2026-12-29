@@ -1,6 +1,6 @@
 {
-  "commit": "c690c932efe685a21997cb7e55b0eae0bd41a001",
-  "generated": "2026-12-29T07:03:58.695Z",
+  "commit": "db42cdb475a96641033790a8158a2be11d4f79b8",
+  "generated": "2026-12-29T07:07:33.423Z",
   "metadata": [
     {
       "__outstatic": {
@@ -45,8 +45,8 @@
     },
     {
       "__outstatic": {
-        "commit": "c690c932efe685a21997cb7e55b0eae0bd41a001",
-        "hash": "4004709725",
+        "commit": "db42cdb475a96641033790a8158a2be11d4f79b8",
+        "hash": "2115324532",
         "path": "outstatic/content/posts/sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most.md"
       },
       "author": {
@@ -59,7 +59,7 @@
       "featured": true,
       "publishedAt": "2026-12-29T06:43:40.762Z",
       "slug": "sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most",
-      "status": "draft",
+      "status": "published",
       "title": "Sending Cargo from Dubai: Straight Answers to the 10 Questions People Ask Most"
     }
   ]

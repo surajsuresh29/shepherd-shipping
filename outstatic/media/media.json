@@ -1,6 +1,6 @@
 {
-  "commit": "c690c932efe685a21997cb7e55b0eae0bd41a001",
-  "generated": "2026-12-29T07:03:58.695Z",
+  "commit": "db42cdb475a96641033790a8158a2be11d4f79b8",
+  "generated": "2026-12-29T07:07:33.423Z",
   "media": [
     {
       "__outstatic": {
@@ -47,6 +47,30 @@
       "alt": "",
       "filename": "cargo-company-scam-warning-signs-dubai-Q0Mz.webp",
       "publishedAt": "2026-12-29T07:00:35.744Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "db42cdb475a96641033790a8158a2be11d4f79b8",
+        "hash": "1573336109",
+        "path": "public/media/images/cargo-company-scam-warning-signs-dubai-c3ND.webp"
+      },
+      "alt": "",
+      "filename": "cargo-company-scam-warning-signs-dubai-c3ND.webp",
+      "publishedAt": "2026-12-29T07:07:33.421Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "db42cdb475a96641033790a8158a2be11d4f79b8",
+        "hash": "1342328776",
+        "path": "public/media/images/door-to-door-cargo-five-legs-AwMT.webp"
+      },
+      "alt": "",
+      "filename": "door-to-door-cargo-five-legs-AwMT.webp",
+      "publishedAt": "2026-12-29T07:07:33.418Z",
       "source": "images",
       "type": "image"
     },
@@ -119,6 +143,18 @@
       "alt": "",
       "filename": "uae-import-duty-vat-landed-cost-example-M3MT.webp",
       "publishedAt": "2026-12-29T07:00:38.545Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "db42cdb475a96641033790a8158a2be11d4f79b8",
+        "hash": "3467226074",
+        "path": "public/media/images/uae-import-duty-vat-landed-cost-example-Q1Nj.webp"
+      },
+      "alt": "",
+      "filename": "uae-import-duty-vat-landed-cost-example-Q1Nj.webp",
+      "publishedAt": "2026-12-29T07:07:33.419Z",
       "source": "images",
       "type": "image"
     }
