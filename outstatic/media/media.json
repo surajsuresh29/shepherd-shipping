@@ -1,6 +1,6 @@
 {
-  "commit": "61fcacb46f8073fc162383c5f02be04fe8a0bd6c",
-  "generated": "2026-12-29T07:00:41.573Z",
+  "commit": "e3f1a87f1ff10e551454b7d44b6bf32e51cfc96b",
+  "generated": "2026-12-29T07:00:45.695Z",
   "media": [
     {
       "__outstatic": {
@@ -11,6 +11,18 @@
       "alt": "",
       "filename": "air-cargo-chargeable-weight-examples-E1MT.webp",
       "publishedAt": "2026-12-29T07:00:22.707Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "e3f1a87f1ff10e551454b7d44b6bf32e51cfc96b",
+        "hash": "3574824595",
+        "path": "public/media/images/air-cargo-chargeable-weight-examples-ExOT.webp"
+      },
+      "alt": "",
+      "filename": "air-cargo-chargeable-weight-examples-ExOT.webp",
+      "publishedAt": "2026-12-29T07:00:45.695Z",
       "source": "images",
       "type": "image"
     },
