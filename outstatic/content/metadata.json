@@ -1,27 +1,7 @@
 {
-  "commit": "55afab43dc2682b3b8911a47bface7c24b2f5012",
-  "generated": "2026-12-29T07:11:04.556Z",
+  "commit": "9fd74ff3d63f0b9f93e92eefff9df970e2b86fce",
+  "generated": "2026-12-29T07:11:25.343Z",
   "metadata": [
-    {
-      "__outstatic": {
-        "commit": "d5255f1e35ea3956e08bdbb2a18590cacaa5da22",
-        "hash": "3999979766",
-        "path": "outstatic/content/posts/incoterms-explained-how-to-read-the-three-letters-on-your-quote-before-they-cost-you.md"
-      },
-      "author": {
-        "name": "Anil Kanattu ",
-        "picture": "/media/images/logo-U3ND.svg"
-      },
-      "category": "Logistics",
-      "collection": "posts",
-      "description": "FOB, CIF, EXW, DDP: a Dubai freight forwarder explains all 11 Incoterms 2020 rules, how to spot which one you agreed to, and the mistakes that cost money.",
-      "photoCaption": "Colourful shipping containers stacked at a port, ready for export",
-      "publishedAt": "2026-11-16T06:26:58.487Z",
-      "readTime": "5 min read",
-      "slug": "incoterms-explained-how-to-read-the-three-letters-on-your-quote-before-they-cost-you",
-      "status": "published",
-      "title": "Incoterms Explained: How to Read the Three Letters on Your Quote Before They Cost You"
-    },
     {
       "__outstatic": {
         "commit": "db42cdb475a96641033790a8158a2be11d4f79b8",
@@ -61,6 +41,26 @@
       "slug": "free-zone-vs-mainland-uae-shipping-customs",
       "status": "published",
       "title": "Free Zone vs Mainland in the UAE: How It Changes Your Shipping, Customs and VAT"
+    },
+    {
+      "__outstatic": {
+        "commit": "9fd74ff3d63f0b9f93e92eefff9df970e2b86fce",
+        "hash": "3049606156",
+        "path": "outstatic/content/posts/incoterms-explained-how-to-read-the-three-letters-on-your-quote-before-they-cost-you.md"
+      },
+      "author": {
+        "name": "Anil Kanattu ",
+        "picture": "/media/images/anil-kanattu--M1OD.png"
+      },
+      "category": "Logistics",
+      "collection": "posts",
+      "description": "FOB, CIF, EXW, DDP: a Dubai freight forwarder explains all 11 Incoterms 2020 rules, how to spot which one you agreed to, and the mistakes that cost money.",
+      "photoCaption": "Colourful shipping containers stacked at a port, ready for export",
+      "publishedAt": "2026-11-16T06:26:58.487Z",
+      "readTime": "5 min read",
+      "slug": "incoterms-explained-how-to-read-the-three-letters-on-your-quote-before-they-cost-you",
+      "status": "published",
+      "title": "Incoterms Explained: How to Read the Three Letters on Your Quote Before They Cost You"
     }
   ]
 }
