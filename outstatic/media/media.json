@@ -1,6 +1,6 @@
 {
-  "commit": "e3f1a87f1ff10e551454b7d44b6bf32e51cfc96b",
-  "generated": "2026-12-29T07:00:45.695Z",
+  "commit": "c690c932efe685a21997cb7e55b0eae0bd41a001",
+  "generated": "2026-12-29T07:03:58.695Z",
   "media": [
     {
       "__outstatic": {
@@ -59,6 +59,18 @@
       "alt": "",
       "filename": "door-to-door-cargo-five-legs-E4Mj.webp",
       "publishedAt": "2026-12-29T07:00:41.573Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "c690c932efe685a21997cb7e55b0eae0bd41a001",
+        "hash": "1342328776",
+        "path": "public/media/images/door-to-door-cargo-five-legs-I4Nj.webp"
+      },
+      "alt": "",
+      "filename": "door-to-door-cargo-five-legs-I4Nj.webp",
+      "publishedAt": "2026-12-29T07:03:58.693Z",
       "source": "images",
       "type": "image"
     },

@@ -8,6 +8,7 @@ author:
 slug: sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most
 description: Air or sea, real costs, transit times, customs duty, door-to-door and how to spot a cargo company that might vanish. Plain answers from a Dubai forwarder.
 coverImage: https://images.unsplash.com/photo-1641743269650-90ee44278fe3?w=1200&h=630&fit=crop&fm=webp&q=75
+featured: true
 ---
 
 Whether you're a trader sending stock to Lagos, a family moving home to Kochi, or a small business importing from Guangzhou, the same questions come up every time you send cargo from Dubai.
@@ -31,8 +32,7 @@ This is where most people get caught out. Air cargo isn't priced on weight alone
 
 Airlines compare the actual weight of your box with its **volumetric weight**, which is length × width × height in centimetres divided by 6,000, and they charge whichever is higher. According to Maersk, the [6,000 divisor is the IATA industry standard](https://www.maersk.com/logistics-explained/transportation-and-freight/2025/03/10/air-cargo-chargeable-weight), although some carriers and express couriers use 5,000, which makes bulky boxes cost even more.
 
-\
-Bar chart comparing actual and volumetric weight for a box of clothes, a TV carton and a box of spare parts
+[![](/media/images/door-to-door-cargo-five-legs-I4Nj.webp)](null)![Bar chart comparing actual and volumetric weight for a box of clothes, a TV carton and a box of spare parts](/media/images/air-cargo-chargeable-weight-examples-E1MT.webp)
 
 A flat-screen TV carton that weighs 22 kg on the scale is charged as 36.8 kg. A small, dense box of spare parts is charged on its real weight. That's why two shipments of "the same weight" can have very different quotes.
 
@@ -142,4 +142,4 @@ Shepherd has been moving cargo out of Dubai since 2004. Our office is in Dafza a
 
 We handle air freight, sea freight, customs clearance and warehousing to Africa, India, China, the US and beyond, and every shipment gets a proper bill of lading or air waybill. Send us what you're shipping, where it's going and roughly how much there is.
 
-Get a quote from our team. We reply within one business day.![](/media/images/air-cargo-chargeable-weight-examples-E1MT.webp)
+Get a quote from our team. We reply within one business day.

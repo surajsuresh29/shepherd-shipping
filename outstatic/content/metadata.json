@@ -1,6 +1,6 @@
 {
-  "commit": "6d344b1a4bb66b99a46fc4dd5ddc821126ff6b97",
-  "generated": "2026-12-29T07:00:22.710Z",
+  "commit": "c690c932efe685a21997cb7e55b0eae0bd41a001",
+  "generated": "2026-12-29T07:03:58.695Z",
   "metadata": [
     {
       "__outstatic": {
@@ -45,8 +45,8 @@
     },
     {
       "__outstatic": {
-        "commit": "6d344b1a4bb66b99a46fc4dd5ddc821126ff6b97",
-        "hash": "3132392156",
+        "commit": "c690c932efe685a21997cb7e55b0eae0bd41a001",
+        "hash": "4004709725",
         "path": "outstatic/content/posts/sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most.md"
       },
       "author": {
@@ -56,6 +56,7 @@
       "collection": "posts",
       "coverImage": "https://images.unsplash.com/photo-1641743269650-90ee44278fe3?w=1200&h=630&fit=crop&fm=webp&q=75",
       "description": "Air or sea, real costs, transit times, customs duty, door-to-door and how to spot a cargo company that might vanish. Plain answers from a Dubai forwarder.",
+      "featured": true,
       "publishedAt": "2026-12-29T06:43:40.762Z",
       "slug": "sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most",
       "status": "draft",
