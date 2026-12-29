@@ -32,7 +32,7 @@ This is where most people get caught out. Air cargo isn't priced on weight alone
 
 Airlines compare the actual weight of your box with its **volumetric weight**, which is length × width × height in centimetres divided by 6,000, and they charge whichever is higher. According to Maersk, the [6,000 divisor is the IATA industry standard](https://www.maersk.com/logistics-explained/transportation-and-freight/2025/03/10/air-cargo-chargeable-weight), although some carriers and express couriers use 5,000, which makes bulky boxes cost even more.
 
-[![](/media/images/door-to-door-cargo-five-legs-I4Nj.webp)](null)![Bar chart comparing actual and volumetric weight for a box of clothes, a TV carton and a box of spare parts](/media/images/air-cargo-chargeable-weight-examples-E1MT.webp)
+![Bar chart comparing actual and volumetric weight for a box of clothes, a TV carton and a box of spare parts](/media/images/air-cargo-chargeable-weight-examples-E1MT.webp)
 
 A flat-screen TV carton that weighs 22 kg on the scale is charged as 36.8 kg. A small, dense box of spare parts is charged on its real weight. That's why two shipments of "the same weight" can have very different quotes.
 

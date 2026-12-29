@@ -1,26 +1,7 @@
 {
-  "commit": "9fd74ff3d63f0b9f93e92eefff9df970e2b86fce",
-  "generated": "2026-12-29T07:11:25.343Z",
+  "commit": "ffe2dd88e89fe8bc5582b2fa644bfbb23edc40d6",
+  "generated": "2026-12-29T07:12:10.176Z",
   "metadata": [
-    {
-      "__outstatic": {
-        "commit": "db42cdb475a96641033790a8158a2be11d4f79b8",
-        "hash": "2115324532",
-        "path": "outstatic/content/posts/sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most.md"
-      },
-      "author": {
-        "name": "Anil Kanattu ",
-        "picture": "/media/images/anil-kanattu--M1OD.png"
-      },
-      "collection": "posts",
-      "coverImage": "https://images.unsplash.com/photo-1641743269650-90ee44278fe3?w=1200&h=630&fit=crop&fm=webp&q=75",
-      "description": "Air or sea, real costs, transit times, customs duty, door-to-door and how to spot a cargo company that might vanish. Plain answers from a Dubai forwarder.",
-      "featured": true,
-      "publishedAt": "2026-12-29T06:43:40.762Z",
-      "slug": "sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most",
-      "status": "published",
-      "title": "Sending Cargo from Dubai: Straight Answers to the 10 Questions People Ask Most"
-    },
     {
       "__outstatic": {
         "commit": "55afab43dc2682b3b8911a47bface7c24b2f5012",
@@ -61,6 +42,25 @@
       "slug": "incoterms-explained-how-to-read-the-three-letters-on-your-quote-before-they-cost-you",
       "status": "published",
       "title": "Incoterms Explained: How to Read the Three Letters on Your Quote Before They Cost You"
+    },
+    {
+      "__outstatic": {
+        "commit": "ffe2dd88e89fe8bc5582b2fa644bfbb23edc40d6",
+        "hash": "3440916581",
+        "path": "outstatic/content/posts/sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most.md"
+      },
+      "author": {
+        "name": "Anil Kanattu ",
+        "picture": "/media/images/anil-kanattu--M1OD.png"
+      },
+      "collection": "posts",
+      "coverImage": "https://images.unsplash.com/photo-1641743269650-90ee44278fe3?w=1200&h=630&fit=crop&fm=webp&q=75",
+      "description": "Air or sea, real costs, transit times, customs duty, door-to-door and how to spot a cargo company that might vanish. Plain answers from a Dubai forwarder.",
+      "featured": true,
+      "publishedAt": "2026-12-29T06:43:40.762Z",
+      "slug": "sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most",
+      "status": "published",
+      "title": "Sending Cargo from Dubai: Straight Answers to the 10 Questions People Ask Most"
     }
   ]
 }
