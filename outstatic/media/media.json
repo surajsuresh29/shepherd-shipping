@@ -1,6 +1,6 @@
 {
-  "commit": "5ad8b6e5aa759eea36bcfe56e385b2e6b44f1a3c",
-  "generated": "2026-12-29T07:00:38.545Z",
+  "commit": "61fcacb46f8073fc162383c5f02be04fe8a0bd6c",
+  "generated": "2026-12-29T07:00:41.573Z",
   "media": [
     {
       "__outstatic": {
@@ -35,6 +35,18 @@
       "alt": "",
       "filename": "cargo-company-scam-warning-signs-dubai-Q0Mz.webp",
       "publishedAt": "2026-12-29T07:00:35.744Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "61fcacb46f8073fc162383c5f02be04fe8a0bd6c",
+        "hash": "1342328776",
+        "path": "public/media/images/door-to-door-cargo-five-legs-E4Mj.webp"
+      },
+      "alt": "",
+      "filename": "door-to-door-cargo-five-legs-E4Mj.webp",
+      "publishedAt": "2026-12-29T07:00:41.573Z",
       "source": "images",
       "type": "image"
     },
