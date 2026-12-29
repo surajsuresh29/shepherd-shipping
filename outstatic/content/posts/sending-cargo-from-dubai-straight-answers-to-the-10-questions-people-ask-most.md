@@ -22,7 +22,7 @@ Here's a simple rule of thumb that works most of the time:
 - **Air** is for anything urgent, valuable or light for its size, like phones, electronics, spare parts, documents and medicines.
 - **Sea** is for anything heavy, bulky or low in value per kilo, like furniture, building materials, machinery and household moves.
 
-The real difference is time. A household shipment from the UAE to the UK, for example, [takes roughly 5 to 6 days by air and 6 to 7 weeks by sea](https://moving.gac.com/resource-centre/whats-the-best-way-to-ship-your-belongings-from-dubai-to-the-uk). Sea freight costs much less per kilo, but you need to be able to wait.
+The real difference is time. A household shipment from the UAE to the UK, for example, takes roughly 5 to 6 days by air and 6 to 7 weeks by sea. Sea freight costs much less per kilo, but you need to be able to wait.
 
 If you can split the shipment, do. Send the few things you need right away by air and everything else by sea.
 
@@ -44,8 +44,8 @@ Sea freight works on volume too. For LCL (a shared container), you usually pay p
 
 It depends on the route, the mode and how quickly customs clears the cargo at the other end. Some typical figures:
 
-- **Jebel Ali to Lagos by sea:** usually [20 to 25 days](https://www.alsharqi.co/?p=53352) port to port
-- **UAE to India, door to door by sea:** usually [20 to 30 days](https://searates.com/blog/post/how-to-ship-from-the-uae-to-india)
+- **Jebel Ali to Lagos by sea:** usually 20 to 25 days port to port
+- **UAE to India, door to door by sea:** usually 20 to 30 days
 - **UAE to the UK, household goods:** about 5 to 6 days by air, 6 to 7 weeks by sea
 
 The sailing or flight is only part of it. Customs clearance, inspections and the final delivery often add more time than the ship or plane. Keep in mind too that shipping routes in the Gulf have been disrupted this year, so ask your forwarder which port your cargo will actually leave from.

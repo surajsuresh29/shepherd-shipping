@@ -1,6 +1,6 @@
 {
-  "commit": "ffe2dd88e89fe8bc5582b2fa644bfbb23edc40d6",
-  "generated": "2026-12-29T07:12:10.176Z",
+  "commit": "85e8ef559c4de39ddf8d2967cedae82d8ac9179c",
+  "generated": "2026-12-29T07:14:16.669Z",
   "metadata": [
     {
       "__outstatic": {
@@ -45,8 +45,8 @@
     },
     {
       "__outstatic": {
-        "commit": "ffe2dd88e89fe8bc5582b2fa644bfbb23edc40d6",
-        "hash": "3440916581",
+        "commit": "85e8ef559c4de39ddf8d2967cedae82d8ac9179c",
+        "hash": "3190465934",
         "path": "outstatic/content/posts/sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most.md"
       },
       "author": {
