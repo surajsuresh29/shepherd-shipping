@@ -1,6 +1,6 @@
 {
-  "commit": "1459f984a1a8babc4e3cbdcf2046a1f3bf31adca",
-  "generated": "2026-12-29T07:00:35.744Z",
+  "commit": "5ad8b6e5aa759eea36bcfe56e385b2e6b44f1a3c",
+  "generated": "2026-12-29T07:00:38.545Z",
   "media": [
     {
       "__outstatic": {
@@ -71,6 +71,18 @@
       "alt": "",
       "filename": "shepherd-icon-M1MT.png",
       "publishedAt": "2026-10-10T20:58:15.593Z",
+      "source": "images",
+      "type": "image"
+    },
+    {
+      "__outstatic": {
+        "commit": "5ad8b6e5aa759eea36bcfe56e385b2e6b44f1a3c",
+        "hash": "3467226074",
+        "path": "public/media/images/uae-import-duty-vat-landed-cost-example-M3MT.webp"
+      },
+      "alt": "",
+      "filename": "uae-import-duty-vat-landed-cost-example-M3MT.webp",
+      "publishedAt": "2026-12-29T07:00:38.545Z",
       "source": "images",
       "type": "image"
     }
