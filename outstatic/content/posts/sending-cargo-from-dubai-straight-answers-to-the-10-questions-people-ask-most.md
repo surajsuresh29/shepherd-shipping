@@ -99,7 +99,7 @@ For commercial goods, yes. Any business importing or exporting through Dubai nee
 This is the question behind most forum posts, and for good reason.
 
 In August 2025, Khaleej Times reported that a Sharjah cargo firm [vanished with customers' goods worth about Dh2 million](https://www.khaleejtimes.com/uae/crime/pakistan-raveed-alam-cargo-service-scam-sharjah). Customers had found it by searching Google for cheap cargo, and it advertised low prices and free pickup. When the goods didn't arrive, the phones went dead, and later the warehouse was found empty. Gulf News and The National have reported similar cases over the years.\
-![](/media/images/cargo-company-scam-warning-signs-dubai-c3ND.webp)
+![Seven warning signs a cargo company may not deliver](/media/images/cargo-company-scam-warning-signs-dubai-c3ND.webp)
 
 Seven warning signs that a cargo company may not deliver, including very low prices, no trade licence and no bill of lading number
 
