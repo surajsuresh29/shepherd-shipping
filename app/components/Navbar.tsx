@@ -52,6 +52,7 @@ export default function Navbar() {
   const [hideOnScroll, setHideOnScroll] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const [isOfficesActive, setIsOfficesActive] = useState(false);
   const servicesRef = useRef<HTMLLIElement>(null);
   const lastScrollY = useRef(0);
   const pathname = usePathname();
@@ -101,6 +102,38 @@ export default function Navbar() {
     setServicesOpen(false);
     setMobileOpen(false);
     setMobileServicesOpen(false);
+  }, [pathname]);
+
+  // Track whether the #offices section is active on /contact (via hash or scroll)
+  useEffect(() => {
+    if (!pathname.startsWith("/contact")) {
+      const id = requestAnimationFrame(() => setIsOfficesActive(false));
+      return () => cancelAnimationFrame(id);
+    }
+
+    const syncFromHash = () => {
+      setIsOfficesActive(window.location.hash === "#offices");
+    };
+    const rafId = requestAnimationFrame(syncFromHash);
+    window.addEventListener("hashchange", syncFromHash);
+
+    const officesEl = document.getElementById("offices");
+    let observer: IntersectionObserver | null = null;
+    if (officesEl) {
+      observer = new IntersectionObserver(
+        ([entry]) => {
+          setIsOfficesActive(entry.isIntersecting);
+        },
+        { rootMargin: "-25% 0px -45% 0px", threshold: 0 }
+      );
+      observer.observe(officesEl);
+    }
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener("hashchange", syncFromHash);
+      observer?.disconnect();
+    };
   }, [pathname]);
 
   return (
@@ -212,19 +245,29 @@ export default function Navbar() {
                 );
               }
 
+              const onContactPage = pathname.startsWith("/contact");
               const isActive =
                 link.href === "/blog"
                   ? pathname.startsWith("/blog")
                   : link.href === "/about"
                   ? pathname.startsWith("/about")
+                  : link.href === "/contact#offices"
+                  ? onContactPage && isOfficesActive
                   : link.href === "/contact"
-                  ? pathname.startsWith("/contact")
+                  ? onContactPage && !isOfficesActive
                   : pathname === link.href;
 
               return (
                 <li key={link.label}>
                   <a
                     href={link.href}
+                    onClick={() => {
+                      if (link.href === "/contact#offices") {
+                        setIsOfficesActive(true);
+                      } else if (link.href === "/contact") {
+                        setIsOfficesActive(false);
+                      }
+                    }}
                     className={`nav-link text-[15px] font-medium tracking-wide transition-colors ${
                       isActive ? "text-secondary" : "text-white hover:text-secondary"
                     }`}

@@ -142,11 +142,11 @@ const relatedServices = [
 
 export default function AirFreightPage() {
   return (
-    <main className="min-h-screen bg-slate-50 pt-28 sm:pt-32 pb-20">
+    <main className="min-h-screen bg-slate-50 pb-20">
       {/* ========================================================
           HERO BANNER SECTION
          ======================================================== */}
-      <section className="shepherd-stripes-bg text-white py-14 sm:py-20 px-6 sm:px-8 border-b border-white/10 relative overflow-hidden">
+      <section className="shepherd-stripes-bg text-white pt-40 pb-14 sm:pt-48 sm:pb-20 px-6 sm:px-8 border-b border-white/10 relative overflow-hidden">
         <div className="max-w-6xl mx-auto relative z-10">
           {/* Breadcrumb Navigation */}
           <nav className="flex items-center gap-2 text-xs sm:text-sm text-slate-300 mb-6">
