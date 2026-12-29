@@ -1,6 +1,6 @@
 {
-  "commit": "db42cdb475a96641033790a8158a2be11d4f79b8",
-  "generated": "2026-12-29T07:07:33.423Z",
+  "commit": "55afab43dc2682b3b8911a47bface7c24b2f5012",
+  "generated": "2026-12-29T07:11:04.556Z",
   "metadata": [
     {
       "__outstatic": {
@@ -24,27 +24,6 @@
     },
     {
       "__outstatic": {
-        "commit": "2c10fcda5604a6d0165a0f2c1bdcc61b43804764",
-        "hash": "1568198586",
-        "path": "outstatic/content/posts/free-zone-vs-mainland-uae-shipping-customs.md"
-      },
-      "author": {
-        "name": "Anil Kanattu ",
-        "picture": "https://avatars.githubusercontent.com/u/356550452?v=4"
-      },
-      "category": "Customs",
-      "collection": "posts",
-      "coverImage": "https://images.unsplash.com/photo-1684695749267-233af13276d0?w=1200&h=630&fit=crop&fm=webp&q=75",
-      "description": "Free zone or mainland? How your UAE licence changes customs duty, VAT, re-exports and who can clear your cargo, explained by a Dubai freight forwarder.",
-      "photoCaption": "Customs & VAT",
-      "publishedAt": "2026-12-09T05:02:14.186Z",
-      "readTime": "7",
-      "slug": "free-zone-vs-mainland-uae-shipping-customs",
-      "status": "published",
-      "title": "Free Zone vs Mainland in the UAE: How It Changes Your Shipping, Customs and VAT"
-    },
-    {
-      "__outstatic": {
         "commit": "db42cdb475a96641033790a8158a2be11d4f79b8",
         "hash": "2115324532",
         "path": "outstatic/content/posts/sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most.md"
@@ -61,6 +40,27 @@
       "slug": "sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most",
       "status": "published",
       "title": "Sending Cargo from Dubai: Straight Answers to the 10 Questions People Ask Most"
+    },
+    {
+      "__outstatic": {
+        "commit": "55afab43dc2682b3b8911a47bface7c24b2f5012",
+        "hash": "523764133",
+        "path": "outstatic/content/posts/free-zone-vs-mainland-uae-shipping-customs.md"
+      },
+      "author": {
+        "name": "Anil Kanattu ",
+        "picture": "/media/images/anil-kanattu--M1OD.png"
+      },
+      "category": "Customs",
+      "collection": "posts",
+      "coverImage": "https://images.unsplash.com/photo-1684695749267-233af13276d0?w=1200&h=630&fit=crop&fm=webp&q=75",
+      "description": "Free zone or mainland? How your UAE licence changes customs duty, VAT, re-exports and who can clear your cargo, explained by a Dubai freight forwarder.",
+      "photoCaption": "Customs & VAT",
+      "publishedAt": "2026-12-09T05:02:14.186Z",
+      "readTime": "7",
+      "slug": "free-zone-vs-mainland-uae-shipping-customs",
+      "status": "published",
+      "title": "Free Zone vs Mainland in the UAE: How It Changes Your Shipping, Customs and VAT"
     }
   ]
 }

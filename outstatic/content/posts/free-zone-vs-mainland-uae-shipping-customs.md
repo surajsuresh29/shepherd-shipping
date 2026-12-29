@@ -4,7 +4,7 @@ publishedAt: 2026-12-09T05:02:14.186Z
 status: published
 author:
   name: "Anil Kanattu "
-  picture: https://avatars.githubusercontent.com/u/356550452?v=4
+  picture: /media/images/anil-kanattu--M1OD.png
 slug: free-zone-vs-mainland-uae-shipping-customs
 description: Free zone or mainland? How your UAE licence changes customs duty, VAT, re-exports and who can clear your cargo, explained by a Dubai freight forwarder.
 coverImage: https://images.unsplash.com/photo-1684695749267-233af13276d0?w=1200&h=630&fit=crop&fm=webp&q=75
