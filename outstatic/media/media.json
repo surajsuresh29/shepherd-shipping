@@ -1,6 +1,6 @@
 {
-  "commit": "77e5764f28596a45c83d2701b88f5e899d1dc9ee",
-  "generated": "2026-12-29T06:50:49.146Z",
+  "commit": "25f2ad870a147789ca3240d72f5209af4d791094",
+  "generated": "2026-12-29T06:50:58.483Z",
   "media": [
     {
       "__outstatic": {
@@ -11,18 +11,6 @@
       "alt": "",
       "filename": "logo-U3ND.svg",
       "publishedAt": "2026-11-04T10:15:11.897Z",
-      "source": "images",
-      "type": "image"
-    },
-    {
-      "__outstatic": {
-        "commit": "77e5764f28596a45c83d2701b88f5e899d1dc9ee",
-        "hash": "3958168961",
-        "path": "public/media/images/screenshot-2026-12-29-at-10.50.32-am-EzMT.png"
-      },
-      "alt": "",
-      "filename": "screenshot-2026-12-29-at-10.50.32-am-EzMT.png",
-      "publishedAt": "2026-12-29T06:50:49.146Z",
       "source": "images",
       "type": "image"
     },
