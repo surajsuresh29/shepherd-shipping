@@ -1,6 +1,6 @@
 {
-  "commit": "2c10fcda5604a6d0165a0f2c1bdcc61b43804764",
-  "generated": "2026-12-09T05:10:39.801Z",
+  "commit": "6d344b1a4bb66b99a46fc4dd5ddc821126ff6b97",
+  "generated": "2026-12-29T07:00:22.710Z",
   "metadata": [
     {
       "__outstatic": {
@@ -42,6 +42,24 @@
       "slug": "free-zone-vs-mainland-uae-shipping-customs",
       "status": "published",
       "title": "Free Zone vs Mainland in the UAE: How It Changes Your Shipping, Customs and VAT"
+    },
+    {
+      "__outstatic": {
+        "commit": "6d344b1a4bb66b99a46fc4dd5ddc821126ff6b97",
+        "hash": "3132392156",
+        "path": "outstatic/content/posts/sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most.md"
+      },
+      "author": {
+        "name": "Anil Kanattu ",
+        "picture": "/media/images/anil-kanattu--M1OD.png"
+      },
+      "collection": "posts",
+      "coverImage": "https://images.unsplash.com/photo-1641743269650-90ee44278fe3?w=1200&h=630&fit=crop&fm=webp&q=75",
+      "description": "Air or sea, real costs, transit times, customs duty, door-to-door and how to spot a cargo company that might vanish. Plain answers from a Dubai forwarder.",
+      "publishedAt": "2026-12-29T06:43:40.762Z",
+      "slug": "sending-cargo-from-dubai-straight-answers-to-the-10-questions-people-ask-most",
+      "status": "draft",
+      "title": "Sending Cargo from Dubai: Straight Answers to the 10 Questions People Ask Most"
     }
   ]
 }
